@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - resetfloor
+  - granpa
+  - granpasoffa
+  - granny
+  - beartrap
+  - floor
+  - grus
+  - bakluckaLocked
+  - motorhuvClosed
+  - BearTrapActivated
+  - bedPlayer
+  - noiseobject
+  - innerdoorclosed
+  - innerdooropen
+  - innerdoorlocked
+  - sheddoorclosed
+  - sheddooropen
+  - sheddoorlocked
+  - vallgrav
+  - tak
+  - crowbar
+  - gardeclosed
+  - gardeopen
+  - luckalclosed
+  - luckalopen
+  - luckarclosed
+  - luckaropen
+  - drawerUte
+  - drawerInne
+  - drawerLitenInne
+  - drawerLitenUte
+  - drawerHallUte
+  - drawerHallInne
+  - loda1Closed
+  - lodaoldinne
+  - lodaoldute
+  - shotgun
+  - teddy
+  - gatefuse
+  - lockpickcollider
+  - matches
+  - firewood
+  - bridgecrank
+  - gateclosed
+  - Fire
+  - crownest
+  - crowbur
+  - playersteal
+  - croweat
+  - giljotinspak
+  - giljotinklinga
+  - sparkplug
+  - giljocutarea
+  - planka
+  - safekey
+  - shotgungranpa
+  - slingshot
+  - stone
+  - matta
+  - ammo
+  - vas
+  - vas2
+  - padlockkey
+  - shedkey
+  - generatorcable
+  - coconut
+  - water
+  - gatelocked
+  - weaponkey
+  - soundNoGranny
+  - monster
+  - robot
+  - trainpairclosed
+  - trainpairopen
+  - trainpairclosed2
+  - trainpairopen2
+  - traindooropen
+  - traindoorclosed
+  - dooractivator
+  - coin
+  - electricswitch
+  - trainkey
+  - accelerator
+  - balkong
+  - brokenwindow
+  - innerdoorblocked
+  - mathiss
+  - ignoreobject
+  - stoneshoot
+  - rat
+  - gasvalve
+  - propane
+  - balloonbox1
+  - balloonbox2
+  - balloonbox3
+  - gascan
+  - propaneinplace
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Player
+  - Ground
+  - House
+  - PostProcessing
+  - ACSCulling
+  - Granny
+  - Granpa
+  - Vallgrav
+  - IgnorePlayer
+  - IgnoreCollider
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default

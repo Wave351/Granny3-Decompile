@@ -1,0 +1,47 @@
+using UnityEngine;
+using UnityEngine.UI;
+
+public partial class bedButton4 : MonoBehaviour
+{
+	public GameObject player;
+
+	public GameObject granny;
+
+	public GameObject granpa;
+
+	public GameObject underBed;
+
+	public GameObject underBedCam;
+
+	public GameObject playerPosition;
+
+	public bool PlayerHiding;
+
+	public GameObject joystick;
+
+	public GameObject crouchButton;
+
+	public GameObject soundHolder;
+
+	public GameObject dropButtonHolder;
+
+	public GameObject shootButtonHolder;
+
+	public GameObject shootGunButtonHolder;
+
+	public GameObject throwButtonHolder;
+
+	public GameObject pickupButton;
+
+	public GameObject openDoorButton;
+
+	public GameObject mittenRing;
+
+	public Sprite hideTexture;
+
+	public Sprite UnhideTexture;
+
+	public Image button;
+
+	public Button btn1;
+}
